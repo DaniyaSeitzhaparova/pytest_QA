@@ -1,0 +1,439 @@
+2026-01-22 21:32:45,445 - INFO - Starting browser
+2026-01-22 21:33:00,397 - INFO - Starting add to cart test
+2026-01-22 21:33:02,342 - INFO - Closing browser
+2026-01-22 21:33:05,276 - INFO - Starting browser
+2026-01-22 21:33:13,473 - INFO - Starting valid login test
+2026-01-22 21:33:20,504 - INFO - Closing browser
+2026-01-22 21:33:23,033 - INFO - Starting browser
+2026-01-22 21:33:32,950 - INFO - Starting invalid login test
+2026-01-22 21:33:37,126 - INFO - Closing browser
+2026-01-22 21:33:47,768 - INFO - Starting browser
+2026-01-22 21:33:54,252 - INFO - Starting add to cart test
+2026-01-22 21:33:57,287 - INFO - Closing browser
+2026-01-22 21:33:59,646 - INFO - Starting browser
+2026-01-22 21:34:09,896 - INFO - Starting valid login test
+2026-01-22 21:34:13,677 - INFO - Closing browser
+2026-01-22 21:34:15,995 - INFO - Starting browser
+2026-01-22 21:34:28,193 - INFO - Starting invalid login test
+2026-01-22 21:34:33,697 - INFO - Closing browser
+2026-01-22 21:44:47,976 - INFO - Starting browser
+2026-01-22 21:44:56,320 - INFO - Starting add to cart test
+2026-01-22 21:45:07,028 - INFO - Closing browser
+2026-01-22 21:45:09,481 - INFO - Starting browser
+2026-01-22 21:45:21,480 - INFO - Starting valid login test
+2026-01-22 21:45:25,393 - INFO - Valid login test passed
+2026-01-22 21:45:25,394 - INFO - Closing browser
+2026-01-22 21:45:27,938 - INFO - Starting browser
+2026-01-22 21:45:36,153 - INFO - Starting invalid login test
+2026-01-22 21:45:40,976 - INFO - Invalid login test passed
+2026-01-22 21:45:40,978 - INFO - Closing browser
+2026-01-22 21:47:27,286 - INFO - Starting browser
+2026-01-22 21:47:33,931 - INFO - Starting add to cart test
+2026-01-22 21:47:39,767 - INFO - Closing browser
+2026-01-22 21:47:42,460 - INFO - Starting browser
+2026-01-22 21:47:53,042 - INFO - Starting browser
+2026-01-22 21:47:59,614 - INFO - Starting add to cart test
+2026-01-22 21:48:07,390 - INFO - Closing browser
+2026-01-22 21:48:10,245 - INFO - Starting browser
+2026-01-22 21:48:17,130 - INFO - Starting valid login test
+2026-01-22 21:48:24,955 - INFO - Closing browser
+2026-01-22 21:48:27,512 - INFO - Starting browser
+2026-01-22 21:48:37,476 - INFO - Starting invalid login test
+2026-01-22 21:48:43,573 - INFO - Closing browser
+2026-01-22 21:50:11,963 - INFO - Starting browser
+2026-01-22 21:50:18,526 - INFO - Starting add to cart test
+2026-01-22 21:50:25,619 - INFO - Closing browser
+2026-01-22 21:50:31,852 - INFO - Starting browser
+2026-01-22 21:50:38,362 - INFO - Starting add to cart test
+2026-01-22 21:50:44,159 - INFO - Closing browser
+2026-01-22 21:50:46,941 - INFO - Starting browser
+2026-01-22 21:50:53,289 - INFO - Starting valid login test
+2026-01-22 21:50:53,443 - INFO - Closing browser
+2026-01-22 21:50:59,041 - INFO - Starting browser
+2026-01-22 21:51:05,530 - INFO - Starting add to cart test
+2026-01-22 21:51:12,626 - INFO - Closing browser
+2026-01-22 21:51:15,168 - INFO - Starting browser
+2026-01-22 21:51:25,623 - INFO - Starting valid login test
+2026-01-22 21:51:28,817 - INFO - Valid login test passed
+2026-01-22 21:51:28,819 - INFO - Closing browser
+2026-01-22 21:51:31,451 - INFO - Starting browser
+2026-01-22 21:51:41,893 - INFO - Starting invalid login test
+2026-01-22 21:51:44,402 - INFO - Invalid login test passed
+2026-01-22 21:51:44,404 - INFO - Closing browser
+2026-01-22 21:52:53,537 - INFO - Starting browser
+2026-01-22 21:53:03,471 - INFO - Starting add to cart test
+2026-01-22 21:53:08,751 - INFO - Closing browser
+2026-01-22 21:53:11,589 - INFO - Starting browser
+2026-01-22 21:53:19,340 - INFO - Starting valid login test
+2026-01-22 21:53:25,683 - INFO - Valid login test passed
+2026-01-22 21:53:25,691 - INFO - Closing browser
+2026-01-22 21:53:28,170 - INFO - Starting browser
+2026-01-22 21:53:38,162 - INFO - Starting invalid login test
+2026-01-22 21:53:40,929 - INFO - Invalid login test passed
+2026-01-22 21:53:40,932 - INFO - Closing browser
+2026-01-22 21:55:55,077 - INFO - Starting browser
+2026-01-22 21:56:03,641 - INFO - Starting add to cart test
+2026-01-22 21:56:19,148 - INFO - Closing browser
+2026-01-22 21:56:21,551 - INFO - Starting browser
+2026-01-22 21:56:30,232 - INFO - Starting valid login test
+2026-01-22 21:56:32,237 - INFO - Closing browser
+2026-01-22 21:56:34,747 - INFO - Starting browser
+2026-01-22 21:56:43,686 - INFO - Starting invalid login test
+2026-01-22 21:56:45,953 - INFO - Closing browser
+2026-01-22 22:33:34,188 - INFO - Starting browser
+2026-01-22 22:33:46,040 - INFO - Starting add to cart test
+2026-01-22 22:33:48,789 - INFO - Closing browser
+2026-01-22 22:33:54,795 - INFO - Starting browser
+2026-01-22 22:34:01,219 - INFO - Starting add to cart test
+2026-01-22 22:34:07,783 - INFO - Closing browser
+2026-01-22 22:34:10,240 - INFO - Starting browser
+2026-01-22 22:34:16,894 - INFO - Starting valid login test
+2026-01-22 22:34:22,764 - INFO - Valid login test passed
+2026-01-22 22:34:22,766 - INFO - Closing browser
+2026-01-22 22:34:25,080 - INFO - Starting browser
+2026-01-22 22:34:31,628 - INFO - Starting invalid login test
+2026-01-22 22:34:36,546 - INFO - Invalid login test passed
+2026-01-22 22:34:36,548 - INFO - Closing browser
+2026-01-22 22:35:56,047 - INFO - Starting browser
+2026-01-22 22:36:03,915 - INFO - Starting add to cart test
+2026-01-22 22:36:18,682 - INFO - Closing browser
+2026-01-22 22:36:21,187 - INFO - Starting browser
+2026-01-22 22:36:30,795 - INFO - Starting valid login test
+2026-01-22 22:36:41,971 - INFO - Valid login test passed
+2026-01-22 22:36:41,985 - INFO - Closing browser
+2026-01-22 22:36:44,271 - INFO - Starting browser
+2026-01-22 22:36:52,034 - INFO - Starting invalid login test
+2026-01-22 22:36:57,696 - INFO - Invalid login test passed
+2026-01-22 22:36:57,700 - INFO - Closing browser
+2026-01-22 22:38:04,244 - INFO - Starting browser
+2026-01-22 22:38:14,438 - INFO - Starting add to cart test
+2026-01-22 22:38:15,857 - INFO - Closing browser
+2026-01-22 22:38:18,685 - INFO - Starting browser
+2026-01-22 22:38:26,889 - INFO - Starting valid login test
+2026-01-22 22:38:31,028 - INFO - Closing browser
+2026-01-22 22:38:33,346 - INFO - Starting browser
+2026-01-22 22:38:44,853 - INFO - Starting invalid login test
+2026-01-22 22:38:47,217 - INFO - Invalid login test passed
+2026-01-22 22:38:47,219 - INFO - Closing browser
+2026-01-22 22:38:55,196 - INFO - Starting browser
+2026-01-22 22:39:03,546 - INFO - Starting add to cart test
+2026-01-22 22:39:07,452 - INFO - Closing browser
+2026-01-22 22:39:10,091 - INFO - Starting browser
+2026-01-22 22:39:17,726 - INFO - Starting valid login test
+2026-01-22 22:39:24,479 - INFO - Valid login test passed
+2026-01-22 22:39:24,481 - INFO - Closing browser
+2026-01-22 22:39:27,613 - INFO - Starting browser
+2026-01-22 22:39:35,673 - INFO - Starting invalid login test
+2026-01-22 22:39:43,592 - INFO - Closing browser
+2026-01-22 22:40:25,488 - INFO - Starting browser
+2026-01-22 22:40:35,945 - INFO - Starting add to cart test
+2026-01-22 22:40:37,180 - INFO - Closing browser
+2026-01-22 22:40:39,574 - INFO - Starting browser
+2026-01-22 22:40:46,115 - INFO - Starting valid login test
+2026-01-22 22:40:53,620 - INFO - Valid login test passed
+2026-01-22 22:40:53,622 - INFO - Closing browser
+2026-01-22 22:40:55,799 - INFO - Starting browser
+2026-01-22 22:41:02,237 - INFO - Starting invalid login test
+2026-01-22 22:41:06,662 - INFO - Invalid login test passed
+2026-01-22 22:41:06,665 - INFO - Closing browser
+2026-01-22 22:41:50,931 - INFO - Starting browser
+2026-01-22 22:41:57,588 - INFO - Starting add to cart test
+2026-01-22 22:42:14,794 - INFO - Closing browser
+2026-01-22 22:42:17,289 - INFO - Starting browser
+2026-01-22 22:42:25,342 - INFO - Starting valid login test
+2026-01-22 22:42:33,539 - INFO - Valid login test passed
+2026-01-22 22:42:33,541 - INFO - Closing browser
+2026-01-22 22:42:35,907 - INFO - Starting browser
+2026-01-22 22:42:46,096 - INFO - Starting invalid login test
+2026-01-22 22:42:51,273 - INFO - Closing browser
+2026-01-22 22:44:20,822 - INFO - Starting browser
+2026-01-22 22:44:29,168 - INFO - Starting add to cart test
+2026-01-22 22:44:31,102 - INFO - Navigated to Products page
+2026-01-22 22:44:31,190 - INFO - Clicked 'Add to cart' for first product
+2026-01-22 22:44:31,242 - INFO - Clicked 'Continue Shopping' in modal
+2026-01-22 22:44:31,716 - INFO - Hovered over cart icon
+2026-01-22 22:44:42,841 - INFO - Closing browser
+2026-01-22 22:44:45,274 - INFO - Starting browser
+2026-01-22 22:44:52,230 - INFO - Starting valid login test
+2026-01-22 22:45:01,306 - INFO - Closing browser
+2026-01-22 22:45:03,976 - INFO - Starting browser
+2026-01-22 22:45:14,422 - INFO - Starting invalid login test
+2026-01-22 22:45:16,916 - INFO - Invalid login test passed
+2026-01-22 22:45:16,918 - INFO - Closing browser
+2026-01-22 22:46:25,809 - INFO - Starting browser
+2026-01-22 22:46:36,714 - INFO - Starting add to cart test
+2026-01-22 22:46:36,896 - INFO - Navigated to Products page
+2026-01-22 22:46:36,948 - INFO - Clicked 'Add to cart' for first product
+2026-01-22 22:46:36,995 - INFO - Clicked 'Continue Shopping' in modal
+2026-01-22 22:46:37,388 - INFO - Hovered over cart icon
+2026-01-22 22:46:48,067 - INFO - Closing browser
+2026-01-22 22:46:50,636 - INFO - Starting browser
+2026-01-22 22:47:02,277 - INFO - Starting valid login test
+2026-01-22 22:47:06,238 - INFO - Closing browser
+2026-01-22 22:47:08,789 - INFO - Starting browser
+2026-01-22 22:47:13,761 - INFO - Starting browser
+2026-01-22 22:47:22,247 - INFO - Starting add to cart test
+2026-01-22 22:47:25,127 - INFO - Navigated to Products page
+2026-01-22 22:47:25,183 - INFO - Clicked 'Add to cart' for first product
+2026-01-22 22:47:25,329 - INFO - Clicked 'Continue Shopping' in modal
+2026-01-22 22:47:25,867 - INFO - Hovered over cart icon
+2026-01-22 22:47:36,953 - INFO - Closing browser
+2026-01-22 22:47:39,622 - INFO - Starting browser
+2026-01-22 22:47:49,763 - INFO - Starting valid login test
+2026-01-22 22:47:56,436 - INFO - Valid login test passed
+2026-01-22 22:47:56,439 - INFO - Closing browser
+2026-01-22 22:47:59,124 - INFO - Starting browser
+2026-01-22 22:48:09,009 - INFO - Starting invalid login test
+2026-01-22 22:48:15,212 - INFO - Closing browser
+2026-01-22 22:50:15,111 - INFO - Starting browser
+2026-01-22 22:50:26,717 - INFO - Starting add to cart test
+2026-01-22 22:50:27,102 - INFO - Navigated to Products page
+2026-01-22 22:50:27,585 - INFO - Clicked 'Add to cart' for first product
+2026-01-22 22:50:28,296 - INFO - Clicked 'Continue Shopping' or 'View Cart'
+2026-01-22 22:50:40,261 - ERROR - Cart quantity element not found
+2026-01-22 22:50:41,772 - INFO - Closing browser
+2026-01-22 22:50:44,668 - INFO - Starting browser
+2026-01-22 22:50:52,628 - INFO - Starting valid login test
+2026-01-22 22:51:01,643 - INFO - Valid login test passed
+2026-01-22 22:51:01,646 - INFO - Closing browser
+2026-01-22 22:51:04,114 - INFO - Starting browser
+2026-01-22 22:51:14,227 - INFO - Starting invalid login test
+2026-01-22 22:51:21,393 - INFO - Invalid login test passed
+2026-01-22 22:51:21,395 - INFO - Closing browser
+2026-01-22 22:52:11,342 - INFO - Starting browser
+2026-01-22 22:52:17,740 - INFO - Starting add to cart test
+2026-01-22 22:52:23,270 - INFO - Navigated to Products page
+2026-01-22 22:52:23,372 - INFO - Clicked 'Add to cart' for first product
+2026-01-22 22:52:33,499 - ERROR - View Cart button did not appear
+2026-01-22 22:52:37,753 - INFO - Closing browser
+2026-01-22 22:52:40,191 - INFO - Starting browser
+2026-01-22 22:54:16,182 - INFO - Starting browser
+2026-01-22 22:54:24,622 - INFO - Starting add to cart test
+2026-01-22 22:54:29,205 - INFO - Navigated to Products page
+2026-01-22 22:54:29,277 - INFO - Clicked 'Add to cart' for first product
+2026-01-22 22:54:34,551 - WARNING - View Cart button not found, navigating directly to cart page
+2026-01-22 22:54:50,540 - ERROR - Cart quantity or product not found
+2026-01-22 22:54:51,111 - INFO - Closing browser
+2026-01-22 22:54:53,577 - INFO - Starting browser
+2026-01-22 22:55:01,071 - INFO - Starting valid login test
+2026-01-22 22:55:08,971 - INFO - Closing browser
+2026-01-22 22:55:11,826 - INFO - Starting browser
+2026-01-22 22:55:19,261 - INFO - Starting invalid login test
+2026-01-22 22:55:27,472 - INFO - Invalid login test passed
+2026-01-22 22:55:27,473 - INFO - Closing browser
+2026-01-22 22:55:33,018 - INFO - Starting browser
+2026-01-22 22:55:43,863 - INFO - Starting add to cart test
+2026-01-22 22:55:44,131 - INFO - Navigated to Products page
+2026-01-22 22:55:44,268 - INFO - Clicked 'Add to cart' for first product
+2026-01-22 22:55:49,907 - WARNING - View Cart button not found, navigating directly to '/view_cart'
+2026-01-22 22:56:05,824 - ERROR - Cart quantity or product not found
+2026-01-22 22:56:06,374 - INFO - Closing browser
+2026-01-22 22:56:09,113 - INFO - Starting browser
+2026-01-22 22:56:15,612 - INFO - Starting valid login test
+2026-01-22 22:56:17,746 - INFO - Closing browser
+2026-01-22 22:56:29,486 - INFO - Starting browser
+2026-01-22 22:56:37,960 - INFO - Starting add to cart test
+2026-01-22 22:56:41,671 - INFO - Navigated to Products page
+2026-01-22 22:56:42,681 - INFO - Clicked 'Add to cart' for first product
+2026-01-22 22:56:48,071 - WARNING - View Cart button not found, navigating directly to '/view_cart'
+2026-01-22 22:57:05,150 - ERROR - Cart quantity or product not found
+2026-01-22 22:57:05,656 - INFO - Closing browser
+2026-01-22 22:57:08,272 - INFO - Starting browser
+2026-01-22 22:57:14,650 - INFO - Starting valid login test
+2026-01-22 22:57:24,054 - INFO - Closing browser
+2026-01-22 22:57:26,782 - INFO - Starting browser
+2026-01-22 22:57:33,128 - INFO - Starting invalid login test
+2026-01-22 22:57:45,807 - INFO - Invalid login test passed
+2026-01-22 22:57:45,809 - INFO - Closing browser
+2026-01-22 22:59:13,594 - INFO - Starting browser
+2026-01-22 22:59:20,955 - INFO - Starting add to cart test
+2026-01-22 22:59:25,809 - INFO - Navigated to Products page
+2026-01-22 22:59:26,250 - INFO - Clicked 'Add to cart' for first product
+2026-01-22 22:59:31,556 - WARNING - View Cart button not found, navigating directly to '/view_cart'
+2026-01-22 22:59:48,060 - ERROR - Cart quantity or product not found
+2026-01-22 22:59:48,637 - INFO - Closing browser
+2026-01-22 22:59:51,100 - INFO - Starting browser
+2026-01-22 22:59:56,494 - INFO - Starting browser
+2026-01-22 23:00:03,001 - INFO - Starting add to cart test
+2026-01-22 23:00:18,755 - INFO - Closing browser
+2026-01-22 23:00:21,278 - INFO - Starting browser
+2026-01-22 23:00:27,586 - INFO - Starting browser
+2026-01-22 23:00:33,965 - INFO - Starting add to cart test
+2026-01-22 23:00:49,714 - INFO - Closing browser
+2026-01-22 23:01:32,016 - INFO - Starting browser
+2026-01-22 23:01:42,860 - INFO - Starting add to cart test
+2026-01-22 23:01:43,036 - INFO - Navigated to Products page
+2026-01-22 23:01:43,131 - INFO - Clicked 'Add to cart' for first product
+2026-01-22 23:01:48,213 - WARNING - View Cart button not found, navigating directly to '/view_cart'
+2026-01-22 23:02:04,747 - ERROR - Cart quantity or product not found
+2026-01-22 23:02:05,381 - INFO - Closing browser
+2026-01-22 23:02:07,901 - INFO - Starting browser
+2026-01-22 23:02:17,135 - INFO - Starting valid login test
+2026-01-22 23:02:22,169 - INFO - Closing browser
+2026-01-22 23:02:26,065 - INFO - Starting browser
+2026-01-22 23:02:36,628 - INFO - Starting invalid login test
+2026-01-22 23:02:42,203 - INFO - Closing browser
+2026-01-22 23:05:03,489 - INFO - Starting browser
+2026-01-22 23:05:09,950 - INFO - Starting add to cart test
+2026-01-22 23:05:15,892 - INFO - Navigated to Products page
+2026-01-22 23:05:15,957 - INFO - Clicked 'Add to cart'
+2026-01-22 23:05:31,146 - WARNING - Modal not found, navigating directly to cart
+2026-01-22 23:05:34,081 - INFO - Cart page loaded
+2026-01-22 23:05:50,068 - INFO - Closing browser
+2026-01-22 23:05:53,056 - INFO - Starting browser
+2026-01-22 23:05:59,879 - INFO - Starting valid login test
+2026-01-22 23:06:07,822 - INFO - Valid login test passed
+2026-01-22 23:06:07,823 - INFO - Closing browser
+2026-01-22 23:06:10,429 - INFO - Starting browser
+2026-01-22 23:06:22,935 - INFO - Starting invalid login test
+2026-01-22 23:06:27,598 - INFO - Closing browser
+2026-01-22 23:07:34,202 - INFO - Starting browser
+2026-01-22 23:07:42,868 - INFO - Starting add to cart test
+2026-01-22 23:07:46,464 - INFO - Navigated to Products page
+2026-01-22 23:07:49,466 - INFO - Clicked 'Add to cart'
+2026-01-22 23:08:04,655 - WARNING - Modal not found, navigating directly to cart
+2026-01-22 23:08:08,182 - INFO - Cart page loaded
+2026-01-22 23:08:08,201 - INFO - Products in cart: 1
+2026-01-22 23:08:08,201 - INFO - Products in cart: 1
+2026-01-22 23:08:08,256 - INFO - Product in cart: Blue Top
+2026-01-22 23:08:08,259 - INFO - Closing browser
+2026-01-22 23:08:10,692 - INFO - Starting browser
+2026-01-22 23:08:18,355 - INFO - Starting browser
+2026-01-22 23:08:27,687 - INFO - Starting invalid login test
+2026-01-22 23:08:32,972 - INFO - Closing browser
+2026-01-22 23:08:40,035 - INFO - Starting browser
+2026-01-22 23:08:46,560 - INFO - Starting add to cart test
+2026-01-22 23:08:50,341 - INFO - Navigated to Products page
+2026-01-22 23:08:50,414 - INFO - Clicked 'Add to cart'
+2026-01-22 23:09:05,532 - WARNING - Modal not found, navigating directly to cart
+2026-01-22 23:09:07,106 - INFO - Cart page loaded
+2026-01-22 23:09:07,128 - INFO - Products in cart: 1
+2026-01-22 23:09:07,128 - INFO - Products in cart: 1
+2026-01-22 23:09:07,172 - INFO - Product in cart: Blue Top
+2026-01-22 23:09:07,174 - INFO - Closing browser
+2026-01-22 23:09:09,575 - INFO - Starting browser
+2026-01-22 23:09:16,222 - INFO - Starting valid login test
+2026-01-22 23:09:23,919 - INFO - Valid login test passed
+2026-01-22 23:09:23,922 - INFO - Closing browser
+2026-01-22 23:09:26,393 - INFO - Starting browser
+2026-01-22 23:09:33,330 - INFO - Starting invalid login test
+2026-01-22 23:09:39,831 - INFO - Invalid login test passed
+2026-01-22 23:09:39,833 - INFO - Closing browser
+2026-01-22 23:15:21,361 - INFO - Starting browser
+2026-01-22 23:15:27,732 - INFO - Starting add to cart test
+2026-01-22 23:15:36,876 - INFO - Navigated to Products page
+2026-01-22 23:15:37,161 - INFO - Clicked 'Add to cart'
+2026-01-22 23:15:52,435 - WARNING - Modal not found, navigating directly to cart
+2026-01-22 23:15:54,132 - INFO - Cart page loaded
+2026-01-22 23:15:54,156 - INFO - Products in cart: 1
+2026-01-22 23:15:54,157 - INFO - Products in cart: 1
+2026-01-22 23:15:54,574 - INFO - Product in cart: Blue Top
+2026-01-22 23:15:54,577 - INFO - Closing browser
+2026-01-22 23:15:58,904 - INFO - Starting browser
+2026-01-22 23:16:07,021 - INFO - Starting valid login test
+2026-01-22 23:16:11,685 - INFO - Valid login test passed
+2026-01-22 23:16:11,686 - INFO - Closing browser
+2026-01-22 23:16:14,121 - INFO - Starting browser
+2026-01-22 23:16:20,403 - INFO - Starting invalid login test
+2026-01-22 23:16:26,837 - INFO - Closing browser
+2026-01-22 23:16:29,743 - INFO - Starting browser
+2026-01-22 23:16:43,413 - INFO - Starting Products page test
+2026-01-22 23:16:48,349 - INFO - Products page opened successfully
+2026-01-22 23:16:48,352 - INFO - Closing browser
+2026-01-22 23:16:52,272 - INFO - Starting browser
+2026-01-22 23:17:03,708 - INFO - Starting Cart page test
+2026-01-22 23:17:05,994 - INFO - Cart page opened successfully
+2026-01-22 23:17:05,995 - INFO - Closing browser
+2026-01-22 23:17:13,767 - INFO - Starting browser
+2026-01-22 23:17:23,597 - INFO - Starting add to cart test
+2026-01-22 23:17:23,926 - INFO - Navigated to Products page
+2026-01-22 23:17:24,140 - INFO - Clicked 'Add to cart'
+2026-01-22 23:17:39,173 - WARNING - Modal not found, navigating directly to cart
+2026-01-22 23:17:40,641 - INFO - Cart page loaded
+2026-01-22 23:17:40,663 - INFO - Products in cart: 1
+2026-01-22 23:17:40,663 - INFO - Products in cart: 1
+2026-01-22 23:17:41,001 - INFO - Product in cart: Blue Top
+2026-01-22 23:17:41,003 - INFO - Closing browser
+2026-01-22 23:17:43,294 - INFO - Starting browser
+2026-01-22 23:17:49,924 - INFO - Starting valid login test
+2026-01-22 23:17:55,826 - INFO - Valid login test passed
+2026-01-22 23:17:55,828 - INFO - Closing browser
+2026-01-22 23:17:58,500 - INFO - Starting browser
+2026-01-22 23:18:08,394 - INFO - Starting invalid login test
+2026-01-22 23:18:14,064 - INFO - Closing browser
+2026-01-22 23:18:16,362 - INFO - Starting browser
+2026-01-22 23:18:25,920 - INFO - Starting Products page test
+2026-01-22 23:18:29,921 - INFO - Products page opened successfully
+2026-01-22 23:18:29,923 - INFO - Closing browser
+2026-01-22 23:18:32,791 - INFO - Starting browser
+2026-01-22 23:18:44,476 - INFO - Starting Cart page test
+2026-01-22 23:18:46,004 - INFO - Cart page opened successfully
+2026-01-22 23:18:46,006 - INFO - Closing browser
+2026-01-22 23:20:16,310 - INFO - Starting browser
+2026-01-22 23:20:23,991 - INFO - Starting add to cart test
+2026-01-22 23:20:28,179 - INFO - Navigated to Products page
+2026-01-22 23:20:28,294 - INFO - Clicked 'Add to cart'
+2026-01-22 23:20:43,552 - WARNING - Modal not found, navigating directly to cart
+2026-01-22 23:20:44,829 - INFO - Cart page loaded
+2026-01-22 23:20:44,848 - INFO - Products in cart: 1
+2026-01-22 23:20:44,848 - INFO - Products in cart: 1
+2026-01-22 23:20:44,940 - INFO - Product in cart: Blue Top
+2026-01-22 23:20:44,942 - INFO - Closing browser
+2026-01-22 23:20:47,460 - INFO - Starting browser
+2026-01-22 23:20:56,806 - INFO - Starting valid login test
+2026-01-22 23:21:02,955 - INFO - Valid login test passed
+2026-01-22 23:21:02,956 - INFO - Closing browser
+2026-01-22 23:21:05,435 - INFO - Starting browser
+2026-01-22 23:21:16,307 - INFO - Starting invalid login test
+2026-01-22 23:21:20,974 - INFO - Closing browser
+2026-01-22 23:21:26,768 - INFO - Starting browser
+2026-01-22 23:21:37,956 - INFO - Starting add to cart test
+2026-01-22 23:21:38,205 - INFO - Navigated to Products page
+2026-01-22 23:21:38,296 - INFO - Clicked 'Add to cart'
+2026-01-22 23:21:53,803 - WARNING - Modal not found, navigating directly to cart
+2026-01-22 23:21:55,186 - INFO - Cart page loaded
+2026-01-22 23:21:55,208 - INFO - Products in cart: 1
+2026-01-22 23:21:55,209 - INFO - Products in cart: 1
+2026-01-22 23:21:55,423 - INFO - Product in cart: Blue Top
+2026-01-22 23:21:55,425 - INFO - Closing browser
+2026-01-22 23:21:57,836 - INFO - Starting browser
+2026-01-22 23:22:05,701 - INFO - Starting valid login test
+2026-01-22 23:22:11,103 - INFO - Valid login test passed
+2026-01-22 23:22:11,105 - INFO - Closing browser
+2026-01-22 23:22:13,934 - INFO - Starting browser
+2026-01-22 23:22:26,356 - INFO - Starting invalid login test
+2026-01-22 23:22:31,031 - INFO - Closing browser
+2026-01-22 23:24:46,195 - INFO - Starting browser
+2026-01-22 23:24:53,216 - INFO - Starting add to cart test
+2026-01-22 23:24:58,915 - INFO - Navigated to Products page
+2026-01-22 23:24:59,166 - INFO - Clicked 'Add to cart'
+2026-01-22 23:25:14,271 - WARNING - Modal not found, navigating directly to cart
+2026-01-22 23:25:15,697 - INFO - Cart page loaded
+2026-01-22 23:25:15,721 - INFO - Products in cart: 1
+2026-01-22 23:25:15,722 - INFO - Products in cart: 1
+2026-01-22 23:25:15,790 - INFO - Product in cart: Blue Top
+2026-01-22 23:25:15,792 - INFO - Closing browser
+2026-01-22 23:25:18,456 - INFO - Starting browser
+2026-01-22 23:25:30,410 - INFO - Starting valid login test
+2026-01-22 23:25:38,777 - INFO - Closing browser
+2026-01-22 23:25:41,309 - INFO - Starting browser
+2026-01-22 23:25:53,948 - INFO - Starting invalid login test
+2026-01-22 23:26:06,467 - INFO - Closing browser
+2026-01-22 23:33:59,680 - INFO - Starting browser
+2026-01-22 23:34:09,692 - INFO - Starting add to cart test
+2026-01-22 23:34:09,907 - INFO - Navigated to Products page
+2026-01-22 23:34:09,983 - INFO - Clicked 'Add to cart'
+2026-01-22 23:34:25,304 - WARNING - Modal not found, navigating directly to cart
+2026-01-22 23:34:26,630 - INFO - Cart page loaded
+2026-01-22 23:34:26,649 - INFO - Products in cart: 1
+2026-01-22 23:34:26,649 - INFO - Products in cart: 1
+2026-01-22 23:34:26,807 - INFO - Product in cart: Blue Top
+2026-01-22 23:34:26,809 - INFO - Closing browser
+2026-01-22 23:34:29,126 - INFO - Starting browser
+2026-01-22 23:34:35,673 - INFO - Starting valid login test
+2026-01-22 23:34:41,583 - INFO - Valid login test passed
+2026-01-22 23:34:41,585 - INFO - Closing browser
+2026-01-22 23:34:44,063 - INFO - Starting browser
+2026-01-22 23:34:50,416 - INFO - Starting invalid login test
+2026-01-22 23:34:59,296 - INFO - Invalid login test passed
+2026-01-22 23:34:59,298 - INFO - Closing browser
